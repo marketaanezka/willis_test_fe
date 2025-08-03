@@ -1,10 +1,10 @@
-import { MovieSearch } from '@/features/MovieSearch/MovieSearch'
 import { Layout } from '@/components/Layout'
+import { CoinPrice } from '@/features/CoinPrice/CoinPrice'
 
 export const Home = () => {
   return (
     <Layout>
-      <MovieSearch />
+      <CoinPrice />
     </Layout>
   )
 }

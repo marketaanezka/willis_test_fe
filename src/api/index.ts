@@ -1,10 +1,10 @@
 import ky from 'ky'
 
 export const api = ky.create({
-  prefixUrl: 'https://api.themoviedb.org/3/',
+  prefixUrl: 'api/api/v3/simple',
   headers: {
     Accept: 'application/json',
     'Content-Type': 'application/json',
-    Authorization: `Bearer ${import.meta.env.VITE_BEARER_TOKEN}`,
+    Authorization: `x-cg-pro-api-key: ${import.meta.env.VITE_API_KEY}`,
   },
 })
